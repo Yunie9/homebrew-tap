@@ -1,18 +1,18 @@
 class Amtop < Formula
   desc "macOS terminal activity monitor and process manager"
   homepage "https://github.com/Yunie9/amtop"
-  version "0.2.0"
+  version "0.3.0"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/Yunie9/amtop/releases/download/v#{version}/amtop-v#{version}-macos-aarch64.tar.gz"
-    sha256 "89385613448fe175cce52c62bd1d907eb6b23ba5a0716f12c214f39d5920eb53"
+    sha256 "b18fda7f7e42ef0c3937215ea74abf898dcca29d7f94c2e724a0ba0f4169d0d1"
   end
 
   on_intel do
     url "https://github.com/Yunie9/amtop/releases/download/v#{version}/amtop-v#{version}-macos-x86_64.tar.gz"
-    sha256 "a0af7d36eca35e0617a3998e1a805707d7e2a967e609743eedf71d0ef474058d"
+    sha256 "c81629beabc20eb2436fe3983c934507e1828f3a8f3b16eb95a0559b9d87f799"
   end
 
   def install
