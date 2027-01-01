@@ -1,6 +1,6 @@
 cask "nomoo" do
-  version "0.1.0,8"
-  sha256 "bc7cbfe7b21f607a09973c7b0a74f6f310efb904c013984d43b18da460d9f631"
+  version "0.1.1,9"
+  sha256 "f6369f3af0562996c8fff6f52b8541123fe94174a3385af37642108ecf3e0092"
 
   url "https://github.com/Yunie9/Nomoo/releases/download/v#{version.csv.first}/Nomoo-#{version.csv.first}-#{version.csv.second}-arm64.zip"
   name "Nomoo"
